@@ -5,8 +5,10 @@ TopBrain_Eval_Metrics__ᛉ_aibolem_𐂐
 
 # TopBrain 🔝🧠 Evaluation Metrics
 
-[<img width="1800" height="360" alt="image" src="https://github.com/user-attachments/assets/e0b915d1-16ad-4fd0-849d-ce0307bacbe0" />
-](https://topbrain2025.grand-challenge.org/)
+[<img width="635" height="213" alt="image" src="https://github.com/user-attachments/assets/7c0aac0d-8bec-4433-9f8e-04a5becdf4b0" />
+](https://topbrain2025.grand-challenge.org/#1-task-2-tracks-40-vessels)
+
+
 
 
 [<img width="80" height="126" alt="image" src="https://github.com/user-attachments/assets/4eb73bd9-f665-46dc-b496-949a017744e9" />
