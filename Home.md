@@ -1,5 +1,6 @@
 [Welcome to the rse-grand-challenge wiki!](https://github.com/ibanknatoPrad/rse-grand-challenge/wiki/Home/)
 
+rse-grand-challenge_ᛉ_ibanknatoPrad_𐂐
 
 # grand-challenge.org
 
